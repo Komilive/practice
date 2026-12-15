@@ -34,4 +34,3 @@ git pull origin master
 - Class
 - Class deep dive
 - Operation &  Condition
-- Loops
