@@ -50,13 +50,13 @@ result4 = give_greet(name="DAVIDDD",)  # default argument
 print("result4:", result4)
 
 
-print("====== SCOPE ======")
+print("====== SCOPE priority======")
 
-b = 100
+b = 100  # 3
 
 
-def calculate(a, b):
-    c = a * b
+def calculate(a, b):  # 2
+    c = a * b  # 1
     print(f"the c value: {c}")
 
 
