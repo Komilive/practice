@@ -42,9 +42,23 @@ def give_greet(name, age=99):
 
 
 # CALL
-result3 = give_greet(name="DAVIDDD", age=23)
+result3 = give_greet(name="DAVIDDD", age=23)  # keyword argument
 print("result3:", result3)
 
 
-result4 = give_greet(name="DAVIDDD",)
+result4 = give_greet(name="DAVIDDD",)  # default argument
 print("result4:", result4)
+
+
+print("====== SCOPE ======")
+
+b = 100
+
+
+def calculate(a, b):
+    c = a * b
+    print(f"the c value: {c}")
+
+
+# CALL
+calculate(5, 10)
