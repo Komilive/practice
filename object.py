@@ -42,6 +42,8 @@ try:
 except KeyError as err:
     print("No origin state property found:", err)
 except AttributeError as err:
+ # except Exception as err: bu har qanday errorlarni handling qilishga yordam beradi
+
     print("No speed found:", err)
 else:
     print("Executed successfully without errors")
